@@ -16,4 +16,5 @@
 
 poetry run yapf --in-place --recursive qhbmlib/
 poetry run yapf --in-place --recursive tests/
+./scripts/check_lint.sh
 poetry run pytest --cov .
