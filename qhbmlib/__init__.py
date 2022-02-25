@@ -12,21 +12,9 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 # ==============================================================================
-"""Import QHBM library modules.*"""
+"""Defines the qhbmlib package."""
 
-from qhbmlib import architectures
-from qhbmlib import circuit_infer
-from qhbmlib import circuit_infer_utils
-from qhbmlib import circuit_model
-from qhbmlib import circuit_model_utils
-from qhbmlib import energy_infer
-from qhbmlib import energy_infer_utils
-from qhbmlib import energy_model
-from qhbmlib import energy_model_utils
-from qhbmlib import hamiltonian_infer
-from qhbmlib import hamiltonian_infer_utils
-from qhbmlib import hamiltonian
-from qhbmlib import qmhl_loss
-from qhbmlib import quantum_data
+from qhbmlib import data
+from qhbmlib import inference
+from qhbmlib import models
 from qhbmlib import utils
-from qhbmlib import vqt_loss
